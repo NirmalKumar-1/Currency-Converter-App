@@ -16,6 +16,5 @@ const currencies = [
   "SZL", "THB", "TJS", "TMT", "TND", "TOP", "TRY", "TTD", "TVD", "TWD",
   "TZS", "UAH", "UGX", "USD", "UYU", "UZS", "VEF", "VES", "VND", "VUV",
   "WST", "XAF", "XAG", "XAU", "XCD", "XCG", "XDR", "XOF", "XPD", "XPF",
-  "XPT", "YER", "ZAR", "ZMW", "ZWL","AED", "AFN", "ALL", "AMD", "ANG",
-  "AOA"
+  "XPT", "YER", "ZAR", "ZMW", "ZWL"
 ];
